@@ -30,7 +30,7 @@ It allows users to add new schools and retrieve a list of schools sorted by prox
 
 ## 🌐 Base URL
 
-https://your-app.onrender.com
+https://eduschool-2bo8.onrender.com/
 
 
 
