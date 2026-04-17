@@ -70,7 +70,7 @@ https://eduschool-2bo8.onrender.com/
     "latitude": 28.7041,
     "longitude": 77.1025
     }
-
+```
 
     Success Response:
 
@@ -155,3 +155,7 @@ https://eduschool-2bo8.onrender.com/
     Source Code (GitHub Repository)
     Live API Endpoint
     Postman Collection Link
+
+
+## Postman testing results included in Google Drive folder.
+    https://drive.google.com/drive/folders/11QmuFLai5K1a3vg4wAAyVB_lguC-GtRS?usp=sharing
